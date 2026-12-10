@@ -12,22 +12,13 @@ Building practical web applications, developer tools, and automation workflows. 
 
 ---
 
-### 🎮 Play Tic-Tac-Toe Against My Profile
-
-<!-- TTT_START -->
-<!-- STATE:......... -->
 <div align="center">
-
-**Your turn (X) — click any dark tile to play!**
-
-| | | |
-| :---: | :---: | :---: |
-| [![Play](https://img.shields.io/badge/%20-161b22?style=for-the-badge)](https://github.com/antianxietio/antianxietio/issues/new?title=ttt%7C0&body=Click+%27Submit+new+issue%27+to+make+your+move!) | [![Play](https://img.shields.io/badge/%20-161b22?style=for-the-badge)](https://github.com/antianxietio/antianxietio/issues/new?title=ttt%7C1&body=Click+%27Submit+new+issue%27+to+make+your+move!) | [![Play](https://img.shields.io/badge/%20-161b22?style=for-the-badge)](https://github.com/antianxietio/antianxietio/issues/new?title=ttt%7C2&body=Click+%27Submit+new+issue%27+to+make+your+move!) |
-| [![Play](https://img.shields.io/badge/%20-161b22?style=for-the-badge)](https://github.com/antianxietio/antianxietio/issues/new?title=ttt%7C3&body=Click+%27Submit+new+issue%27+to+make+your+move!) | [![Play](https://img.shields.io/badge/%20-161b22?style=for-the-badge)](https://github.com/antianxietio/antianxietio/issues/new?title=ttt%7C4&body=Click+%27Submit+new+issue%27+to+make+your+move!) | [![Play](https://img.shields.io/badge/%20-161b22?style=for-the-badge)](https://github.com/antianxietio/antianxietio/issues/new?title=ttt%7C5&body=Click+%27Submit+new+issue%27+to+make+your+move!) |
-| [![Play](https://img.shields.io/badge/%20-161b22?style=for-the-badge)](https://github.com/antianxietio/antianxietio/issues/new?title=ttt%7C6&body=Click+%27Submit+new+issue%27+to+make+your+move!) | [![Play](https://img.shields.io/badge/%20-161b22?style=for-the-badge)](https://github.com/antianxietio/antianxietio/issues/new?title=ttt%7C7&body=Click+%27Submit+new+issue%27+to+make+your+move!) | [![Play](https://img.shields.io/badge/%20-161b22?style=for-the-badge)](https://github.com/antianxietio/antianxietio/issues/new?title=ttt%7C8&body=Click+%27Submit+new+issue%27+to+make+your+move!) |
-
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/antianxietio/antianxietio/output/pacman-contribution-graph-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/antianxietio/antianxietio/output/pacman-contribution-graph.svg" />
+    <img alt="pacman-contribution-graph" src="https://raw.githubusercontent.com/antianxietio/antianxietio/output/pacman-contribution-graph-dark.svg" />
+  </picture>
 </div>
-<!-- TTT_END -->
 
 ---
 
