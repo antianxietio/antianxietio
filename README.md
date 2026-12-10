@@ -37,7 +37,7 @@ Building practical web applications, developer tools, and automation workflows. 
 ### Tech Stack
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,java,ts,js,cpp,react,nextjs,fastapi,nodejs,bun,mysql,mongodb,supabase,git,linux&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=archlinux,python,java,ts,js,cpp,react,nextjs,fastapi,nodejs,bun,mysql,mongodb,supabase,git,linux&theme=dark" />
 </p>
 
 ---
