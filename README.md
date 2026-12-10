@@ -18,13 +18,13 @@ Building practical web applications, developer tools, and automation workflows. 
 <!-- STATE:......... -->
 <div align="center">
 
-**Your turn (❌) — click any square to play!**
+**Your turn (X) — click any dark tile to play!**
 
 | | | |
 | :---: | :---: | :---: |
-| [⬜](https://github.com/antianxietio/antianxietio/issues/new?title=ttt%7C0&body=Click+%27Submit+new+issue%27+to+make+your+move!) | [⬜](https://github.com/antianxietio/antianxietio/issues/new?title=ttt%7C1&body=Click+%27Submit+new+issue%27+to+make+your+move!) | [⬜](https://github.com/antianxietio/antianxietio/issues/new?title=ttt%7C2&body=Click+%27Submit+new+issue%27+to+make+your+move!) |
-| [⬜](https://github.com/antianxietio/antianxietio/issues/new?title=ttt%7C3&body=Click+%27Submit+new+issue%27+to+make+your+move!) | [⬜](https://github.com/antianxietio/antianxietio/issues/new?title=ttt%7C4&body=Click+%27Submit+new+issue%27+to+make+your+move!) | [⬜](https://github.com/antianxietio/antianxietio/issues/new?title=ttt%7C5&body=Click+%27Submit+new+issue%27+to+make+your+move!) |
-| [⬜](https://github.com/antianxietio/antianxietio/issues/new?title=ttt%7C6&body=Click+%27Submit+new+issue%27+to+make+your+move!) | [⬜](https://github.com/antianxietio/antianxietio/issues/new?title=ttt%7C7&body=Click+%27Submit+new+issue%27+to+make+your+move!) | [⬜](https://github.com/antianxietio/antianxietio/issues/new?title=ttt%7C8&body=Click+%27Submit+new+issue%27+to+make+your+move!) |
+| [![Play](https://img.shields.io/badge/%20-161b22?style=for-the-badge)](https://github.com/antianxietio/antianxietio/issues/new?title=ttt%7C0&body=Click+%27Submit+new+issue%27+to+make+your+move!) | [![Play](https://img.shields.io/badge/%20-161b22?style=for-the-badge)](https://github.com/antianxietio/antianxietio/issues/new?title=ttt%7C1&body=Click+%27Submit+new+issue%27+to+make+your+move!) | [![Play](https://img.shields.io/badge/%20-161b22?style=for-the-badge)](https://github.com/antianxietio/antianxietio/issues/new?title=ttt%7C2&body=Click+%27Submit+new+issue%27+to+make+your+move!) |
+| [![Play](https://img.shields.io/badge/%20-161b22?style=for-the-badge)](https://github.com/antianxietio/antianxietio/issues/new?title=ttt%7C3&body=Click+%27Submit+new+issue%27+to+make+your+move!) | [![Play](https://img.shields.io/badge/%20-161b22?style=for-the-badge)](https://github.com/antianxietio/antianxietio/issues/new?title=ttt%7C4&body=Click+%27Submit+new+issue%27+to+make+your+move!) | [![Play](https://img.shields.io/badge/%20-161b22?style=for-the-badge)](https://github.com/antianxietio/antianxietio/issues/new?title=ttt%7C5&body=Click+%27Submit+new+issue%27+to+make+your+move!) |
+| [![Play](https://img.shields.io/badge/%20-161b22?style=for-the-badge)](https://github.com/antianxietio/antianxietio/issues/new?title=ttt%7C6&body=Click+%27Submit+new+issue%27+to+make+your+move!) | [![Play](https://img.shields.io/badge/%20-161b22?style=for-the-badge)](https://github.com/antianxietio/antianxietio/issues/new?title=ttt%7C7&body=Click+%27Submit+new+issue%27+to+make+your+move!) | [![Play](https://img.shields.io/badge/%20-161b22?style=for-the-badge)](https://github.com/antianxietio/antianxietio/issues/new?title=ttt%7C8&body=Click+%27Submit+new+issue%27+to+make+your+move!) |
 
 </div>
 <!-- TTT_END -->
@@ -54,6 +54,5 @@ Building practical web applications, developer tools, and automation workflows. 
 ### Activity
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=antianxietio&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=antianxietio&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117" height="150" />
+  <img src="https://streak-stats.demolab.com/?user=antianxietio&theme=github-dark-blue&hide_border=true&background=0d1117" height="150" />
 </p>
