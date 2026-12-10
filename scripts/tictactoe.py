@@ -52,19 +52,19 @@ def render_board(board, status_text, game_over=False):
             idx = r * 3 + c
             cell = board[idx]
             if cell == "X":
-                row_cells.append("❌")
+                row_cells.append("![X](https://img.shields.io/badge/X-00F5FF?style=for-the-badge)")
             elif cell == "O":
-                row_cells.append("⭕")
+                row_cells.append("![O](https://img.shields.io/badge/O-9200FF?style=for-the-badge)")
             elif game_over:
-                row_cells.append("⬛")
+                row_cells.append("![-](https://img.shields.io/badge/%20-0d1117?style=for-the-badge)")
             else:
                 url = f"https://github.com/{USER}/{REPO}/issues/new?title=ttt%7C{idx}&body=Click+%27Submit+new+issue%27+to+make+your+move!"
-                row_cells.append(f"[⬜]({url})")
+                row_cells.append(f"[![Play](https://img.shields.io/badge/%20-161b22?style=for-the-badge)]({url})")
         lines.append(f"| {' | '.join(row_cells)} |")
 
     if game_over:
         reset_url = f"https://github.com/{USER}/{REPO}/issues/new?title=ttt%7Creset&body=Click+%27Submit+new+issue%27+to+start+a+new+game!"
-        lines.append(f"\n[🔄 Play Again]({reset_url})")
+        lines.append(f"\n[![Play Again](https://img.shields.io/badge/Play%20Again-00C9A7?style=for-the-badge)]({reset_url})")
 
     lines.append("\n</div>")
     lines.append("<!-- TTT_END -->")
